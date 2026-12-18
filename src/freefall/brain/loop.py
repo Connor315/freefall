@@ -2029,9 +2029,9 @@ class Brain:
             # itself conditional on a still screen so legitimate multi-step
             # actions at the same coordinates are not blocked.
             self.feedback.append(
-                "You repeated exactly the same actions, but the screen changed. That may be animation rather "
-                "than task progress. Check whether the requested state is already reached before repeating "
-                "anything, especially a toggle such as Play/Pause."
+                "You proposed the same actions again while the screen changed. The actions may not have run, "
+                "or the change may be animation rather than task progress. Check whether the requested state "
+                "is already reached before repeating anything, especially a toggle such as Play/Pause."
             )
         if len(self._repeat_blocked) == len(acts):
             result.status = "stuck"
